@@ -2,7 +2,7 @@
 
 **Question:** Who is leaving this telecom provider, why, and what is it costing?
 
-![Dashboard overview](screenshots/page1-overview.png)
+![Revenue at risk](page5-revenue-at-risk.png)
 
 ## Key findings
 - **26.5% of 7,000+ customers churned**, costing about **$1.65M a year** in lost revenue.
@@ -25,6 +25,6 @@ Power BI · DAX measures · data modelling · slicers · data cleaning · busine
 |---|---|
 | `Telecom_Churn.pbix` | Power BI report (open in Power BI Desktop, free) |
 | `Telecom_Churn.pdf` | Full 5-page dashboard as PDF |
-| `screenshots` | Dashboard images |
+| `page1` to `page5` .png | Dashboard screenshots |
 
 **Data:** Telecom Customer Churn dataset, Maven Analytics (Data Playground)
