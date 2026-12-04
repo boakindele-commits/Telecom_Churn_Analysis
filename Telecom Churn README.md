@@ -25,6 +25,6 @@ Power BI · DAX measures · data modelling · slicers · data cleaning · busine
 |---|---|
 | `Telecom_Churn.pbix` | Power BI report (open in Power BI Desktop, free) |
 | `Telecom_Churn.pdf` | Full 5-page dashboard as PDF |
-| `screenshots/` | Dashboard images |
+| `screenshots` | Dashboard images |
 
 **Data:** Telecom Customer Churn dataset, Maven Analytics (Data Playground)
